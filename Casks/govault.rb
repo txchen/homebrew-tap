@@ -1,9 +1,9 @@
 cask "govault" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.11"
-  sha256 arm:   "e91fa20b04778b77212bf6ed1e64a7f150fb7ede054cb501ca10ba21a8063545",
-         intel: "340572614ccab1758551066fb12d59d01021b8d8554d8bb108a1729f073a8e94"
+  version "0.9.12"
+  sha256 arm:   "b5c97cacb6b358f7b1654904d08eb7ec5975ab8d526352e6bc5d3087089566e9",
+         intel: "f7d202606f5b689c111bff3cbbf5fe878f529daa2d27135fcfae86876ff6d159"
 
   url "https://github.com/txchen/govault/releases/download/v#{version}/govault-#{version}-macos-#{arch}.dmg"
   name "GoVault"
